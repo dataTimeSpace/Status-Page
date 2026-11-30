@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Incidents from '$lib/components/Incidents.svelte';
-	import Status from '$lib/components/Status.svelte';
-	import System from '$lib/components/System.svelte';
+	import Incidents from '#lib/components/Incidents.svelte';
+	import Status from '#lib/components/Status.svelte';
+	import System from '#lib/components/System.svelte';
 
 	import type { PageData } from './$types';
 

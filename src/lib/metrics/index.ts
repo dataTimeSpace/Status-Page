@@ -1,5 +1,5 @@
-import reports from '$lib/logs.json';
-import { StatusCode, type ReportFile, type Status } from '$lib/types';
+import reports from '#lib/logs.json';
+import { StatusCode, type ReportFile, type Status } from '#lib/types.ts';
 import moment from 'moment';
 
 export function loadStatusReport(): Array<[string, Status[]]> {

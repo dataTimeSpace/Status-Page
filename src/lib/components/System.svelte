@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { StatusCode, type Status } from '$lib/types';
+	import { StatusCode, type Status } from '#lib/types.ts';
 
 	export let systems: Array<[string, Status[]]>;
 

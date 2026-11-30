@@ -1,4 +1,4 @@
-import { loadIncidents, loadStatusReport } from '$lib/metrics';
+import { loadIncidents, loadStatusReport } from '#lib/metrics/index.ts';
 import { error } from '@sveltejs/kit';
 import type { PageLoad } from './$types';
 
