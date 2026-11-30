@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ReportFile } from '$lib/types';
+	import type { ReportFile } from '#lib/types.ts';
 	import moment from 'moment';
 
 	export let incidents: ReportFile['incidents'];
